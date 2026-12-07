@@ -2,7 +2,8 @@
 // 1. RECIPE DATA
 // ==========================================
 
-const API = ["5500", "5501"].includes(location.port) ? "http://127.0.0.1:5000" : "";
+const configuredApi = (window.FOODIE_API_URL || "").trim().replace(/\/$/, "");
+const API = configuredApi || (["5500", "5501"].includes(location.port) ? "http://127.0.0.1:5000" : "");
 const _fetch = window.fetch.bind(window);
 window.fetch = (url, options) =>
     _fetch(typeof url === "string" && url.startsWith("/api/") ? API + url : url, options);

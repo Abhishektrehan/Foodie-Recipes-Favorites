@@ -1,5 +1,5 @@
-const CACHE_NAME = "foodie-shell-v15";
-const APP_FILES = ["./", "index.html", "thankyou.html", "css/style.css", "js/script.js", "manifest.json", "images/foodie-icon.svg"];
+const CACHE_NAME = "foodie-shell-v16";
+const APP_FILES = ["./", "index.html", "thankyou.html", "css/style.css", "js/config.js", "js/script.js", "manifest.json", "images/foodie-icon.svg"];
 
 self.addEventListener("install", event => {
     event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(APP_FILES)));
@@ -16,6 +16,13 @@ self.addEventListener("fetch", event => {
     const url = new URL(request.url);
     if (request.method !== "GET" || url.origin !== self.location.origin) return;
     if (url.pathname.startsWith("/api/")) return;
+    if (url.pathname.endsWith("/js/config.js")) {
+        event.respondWith(fetch(request).then(response => {
+            if (response.ok) caches.open(CACHE_NAME).then(cache => cache.put(request, response.clone()));
+            return response;
+        }).catch(() => caches.match(request)));
+        return;
+    }
     if (request.mode === "navigate") {
         event.respondWith(fetch(request).then(response => {
             const copy = response.clone();
