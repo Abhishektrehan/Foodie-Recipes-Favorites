@@ -1,0 +1,12 @@
+{
+  "name": "Foodie Recipes",
+  "short_name": "Foodie",
+  "description": "Browse, save, and plan favorite recipes.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fce4ec",
+  "theme_color": "#e76f35",
+  "icons": [
+    { "src": "images/foodie-icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

@@ -1,0 +1,1025 @@
+[
+  {
+    "id": 1,
+    "name": "Pancakes",
+    "category": "Fast Food",
+    "time": "15 min",
+    "rating": "4.8",
+    "image": "https://images.unsplash.com/photo-1528207776546-365bb710ee93?w=600",
+    "ingredients": [
+      "Flour",
+      "Milk",
+      "Sugar",
+      "Egg",
+      "Baking powder",
+      "Butter"
+    ],
+    "instructions": [
+      "Mix flour, sugar and baking powder.",
+      "Add milk and egg.",
+      "Mix into a smooth batter.",
+      "Heat a buttered pan.",
+      "Pour batter and cook both sides.",
+      "Serve with syrup or fruit."
+    ],
+    "minutes": 15,
+    "vegetarian": true,
+    "difficulty": "Easy",
+    "tags": [
+      "Quick ⚡"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Fresh Sandwich",
+    "category": "Fast Food",
+    "time": "10 min",
+    "rating": "4.6",
+    "image": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=600",
+    "ingredients": [
+      "Bread slices",
+      "Tomato",
+      "Cucumber",
+      "Cheese",
+      "Butter",
+      "Mayonnaise"
+    ],
+    "instructions": [
+      "Spread butter on bread slices.",
+      "Add cucumber and tomato.",
+      "Add cheese and mayonnaise.",
+      "Place another bread slice on top.",
+      "Cut and serve fresh."
+    ],
+    "minutes": 10,
+    "vegetarian": true,
+    "difficulty": "Easy",
+    "tags": [
+      "Quick ⚡",
+      "Healthy 🥗"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Delicious Pizza",
+    "category": "Italian",
+    "time": "30 min",
+    "rating": "4.9",
+    "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?w=600",
+    "ingredients": [
+      "Pizza base",
+      "Tomato sauce",
+      "Mozzarella cheese",
+      "Onion",
+      "Capsicum",
+      "Olives"
+    ],
+    "instructions": [
+      "Preheat your oven to 200°C.",
+      "Spread tomato sauce over the pizza base.",
+      "Add cheese and your favorite toppings.",
+      "Bake for 12-15 minutes.",
+      "Slice and serve hot!"
+    ],
+    "minutes": 30,
+    "vegetarian": true,
+    "difficulty": "Easy",
+    "tags": [
+      "Quick ⚡",
+      "Healthy 🥗"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Cheese Burger",
+    "category": "Fast Food",
+    "time": "20 min",
+    "rating": "4.8",
+    "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600",
+    "ingredients": [
+      "Burger buns",
+      "Burger patty",
+      "Cheese slice",
+      "Lettuce",
+      "Tomato",
+      "Mayonnaise"
+    ],
+    "instructions": [
+      "Cook the burger patty thoroughly.",
+      "Toast the burger buns.",
+      "Place lettuce and tomato on the bun.",
+      "Add the patty and cheese.",
+      "Add mayonnaise and serve."
+    ],
+    "minutes": 20,
+    "vegetarian": false,
+    "difficulty": "Easy",
+    "tags": [
+      "Quick ⚡"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Creamy Pasta",
+    "category": "Italian",
+    "time": "25 min",
+    "rating": "4.7",
+    "image": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=600",
+    "ingredients": [
+      "Pasta",
+      "Fresh cream",
+      "Garlic",
+      "Butter",
+      "Black pepper",
+      "Cheese"
+    ],
+    "instructions": [
+      "Boil pasta until cooked.",
+      "Heat butter in a pan.",
+      "Add garlic and cook briefly.",
+      "Add cream and black pepper.",
+      "Mix pasta with the sauce.",
+      "Add cheese and serve."
+    ],
+    "minutes": 25,
+    "vegetarian": true,
+    "difficulty": "Easy",
+    "tags": [
+      "Quick ⚡"
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Chicken Biryani",
+    "category": "Indian",
+    "time": "45 min",
+    "rating": "4.9",
+    "image": "https://images.unsplash.com/photo-1589302168068-964664d93dc0?w=600",
+    "ingredients": [
+      "Basmati rice",
+      "Chicken",
+      "Onions",
+      "Yogurt",
+      "Biryani masala",
+      "Spices"
+    ],
+    "instructions": [
+      "Marinate chicken with yogurt and spices.",
+      "Fry onions until golden.",
+      "Cook chicken with the masala.",
+      "Prepare rice separately until partly cooked.",
+      "Layer rice over chicken and cook on low heat.",
+      "Serve hot."
+    ],
+    "minutes": 45,
+    "vegetarian": false,
+    "difficulty": "Medium",
+    "tags": [
+      "Spicy 🌶"
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Paneer Butter Masala",
+    "category": "Indian",
+    "time": "35 min",
+    "rating": "4.8",
+    "image": "https://images.unsplash.com/photo-1631452180519-c014fe946bc7?w=600",
+    "ingredients": [
+      "Paneer",
+      "Tomatoes",
+      "Butter",
+      "Fresh cream",
+      "Ginger garlic paste",
+      "Indian spices"
+    ],
+    "instructions": [
+      "Heat butter in a pan.",
+      "Cook tomatoes with spices.",
+      "Blend the mixture into a smooth gravy.",
+      "Add paneer cubes.",
+      "Add cream and simmer.",
+      "Serve with naan or rice."
+    ],
+    "minutes": 35,
+    "vegetarian": true,
+    "difficulty": "Easy",
+    "tags": [
+      "Healthy 🥗",
+      "Spicy 🌶"
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Chocolate Cake",
+    "category": "Desserts",
+    "time": "45 min",
+    "rating": "5.0",
+    "image": "https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=600",
+    "ingredients": [
+      "Flour",
+      "Cocoa powder",
+      "Sugar",
+      "Milk",
+      "Eggs",
+      "Butter"
+    ],
+    "instructions": [
+      "Preheat oven to 180°C.",
+      "Mix flour, cocoa and sugar.",
+      "Add milk, eggs and butter.",
+      "Mix until smooth.",
+      "Pour into a cake tin.",
+      "Bake for 30-35 minutes."
+    ],
+    "minutes": 45,
+    "vegetarian": true,
+    "difficulty": "Medium",
+    "tags": []
+  },
+  {
+    "id": 9,
+    "name": "Gulab Jamun",
+    "category": "Desserts",
+    "time": "30 min",
+    "rating": "4.9",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Gulab.jamun.jpg?width=600",
+    "ingredients": [
+      "Milk powder",
+      "All-purpose flour",
+      "Milk",
+      "Sugar",
+      "Cardamom",
+      "Ghee"
+    ],
+    "instructions": [
+      "Mix milk powder, flour and milk.",
+      "Make a soft dough.",
+      "Shape the dough into small balls.",
+      "Fry until golden brown.",
+      "Prepare sugar syrup with cardamom.",
+      "Soak the balls in warm syrup.",
+      "Serve warm."
+    ],
+    "minutes": 30,
+    "vegetarian": true,
+    "difficulty": "Easy",
+    "tags": [
+      "Quick ⚡"
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Chocolate Brownies",
+    "category": "Desserts",
+    "time": "35 min",
+    "rating": "4.9",
+    "image": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=600",
+    "ingredients": [
+      "Dark chocolate",
+      "Butter",
+      "Sugar",
+      "Flour",
+      "Eggs",
+      "Cocoa powder"
+    ],
+    "instructions": [
+      "Melt chocolate and butter.",
+      "Add sugar and eggs.",
+      "Mix in flour and cocoa powder.",
+      "Pour the batter into a baking tray.",
+      "Bake at 180°C for 25 minutes.",
+      "Cool, cut into squares and serve."
+    ],
+    "minutes": 35,
+    "vegetarian": true,
+    "difficulty": "Easy",
+    "tags": []
+  },
+  {
+    "id": 11,
+    "name": "Strawberry Ice Cream",
+    "category": "Desserts",
+    "time": "20 min + freezing",
+    "rating": "4.8",
+    "image": "https://images.unsplash.com/photo-1497034825429-c343d7c6a68f?w=600",
+    "ingredients": [
+      "Fresh strawberries",
+      "Fresh cream",
+      "Condensed milk",
+      "Sugar",
+      "Vanilla extract"
+    ],
+    "instructions": [
+      "Wash and blend the strawberries.",
+      "Whip the fresh cream.",
+      "Add condensed milk and vanilla.",
+      "Mix in the strawberry puree.",
+      "Pour into a freezer-safe container.",
+      "Freeze until firm.",
+      "Serve chilled."
+    ],
+    "minutes": 20,
+    "vegetarian": true,
+    "difficulty": "Easy",
+    "tags": [
+      "Quick ⚡"
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Cheesecake",
+    "category": "Desserts",
+    "time": "60 min",
+    "rating": "4.9",
+    "image": "https://images.unsplash.com/photo-1533134242443-d4fd215305ad?w=600",
+    "ingredients": [
+      "Cream cheese",
+      "Digestive biscuits",
+      "Butter",
+      "Sugar",
+      "Fresh cream",
+      "Vanilla extract"
+    ],
+    "instructions": [
+      "Crush the digestive biscuits.",
+      "Mix with melted butter.",
+      "Press into a cake tin.",
+      "Beat cream cheese and sugar.",
+      "Add cream and vanilla extract.",
+      "Pour over the biscuit base.",
+      "Bake until set and chill before serving."
+    ],
+    "minutes": 60,
+    "vegetarian": true,
+    "difficulty": "Hard",
+    "tags": []
+  },
+  {
+    "id": 13,
+    "name": "Armenian Lavash Wrap",
+    "category": "Armenian",
+    "time": "35 min",
+    "rating": "4.8",
+    "image": "https://images.unsplash.com/photo-1565299507177-b0ac66763828?w=600",
+    "ingredients": [
+      "Lavash bread",
+      "Grilled chicken",
+      "Tomato",
+      "Cucumber",
+      "Garlic yogurt",
+      "Parsley"
+    ],
+    "instructions": [
+      "Grill seasoned chicken until cooked through.",
+      "Slice the chicken and fresh vegetables.",
+      "Spread garlic yogurt over lavash.",
+      "Add chicken and vegetables, roll tightly, and serve."
+    ],
+    "minutes": 35,
+    "vegetarian": false,
+    "difficulty": "Easy",
+    "tags": [
+      "Spicy 🌶"
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Chicken Teriyaki Rice Bowl",
+    "category": "Japanese",
+    "time": "30 min",
+    "rating": "4.8",
+    "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=600",
+    "ingredients": [
+      "Chicken",
+      "Rice",
+      "Soy sauce",
+      "Mirin",
+      "Honey",
+      "Spring onion"
+    ],
+    "instructions": [
+      "Cook rice according to package directions.",
+      "Simmer soy sauce, mirin, and honey.",
+      "Cook chicken in a pan until done.",
+      "Coat with teriyaki sauce and serve over rice with spring onion."
+    ],
+    "minutes": 30,
+    "vegetarian": false,
+    "difficulty": "Easy",
+    "tags": [
+      "Quick ⚡"
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Vegetable Chow Mein",
+    "category": "Chinese",
+    "time": "25 min",
+    "rating": "4.7",
+    "image": "https://images.unsplash.com/photo-1585032226651-759b368d7246?w=600",
+    "ingredients": [
+      "Noodles",
+      "Cabbage",
+      "Carrot",
+      "Bell pepper",
+      "Soy sauce",
+      "Garlic"
+    ],
+    "instructions": [
+      "Cook noodles and drain.",
+      "Stir-fry garlic and sliced vegetables.",
+      "Add noodles and soy sauce.",
+      "Toss over high heat and serve."
+    ],
+    "minutes": 25,
+    "vegetarian": true,
+    "difficulty": "Easy",
+    "tags": [
+      "Quick ⚡",
+      "Healthy 🥗"
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Masala Dosa",
+    "category": "Indian",
+    "time": "40 min",
+    "rating": "4.8",
+    "image": "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?w=600",
+    "ingredients": [
+      "Dosa batter",
+      "Potatoes",
+      "Onion",
+      "Mustard seeds",
+      "Curry leaves",
+      "Oil"
+    ],
+    "instructions": [
+      "Cook mustard seeds, onion, and curry leaves.",
+      "Add mashed potatoes and season.",
+      "Spread dosa batter thinly on a hot pan.",
+      "Add potato filling, fold, and serve with chutney."
+    ],
+    "minutes": 40,
+    "vegetarian": true,
+    "difficulty": "Medium",
+    "tags": [
+      "Spicy 🌶"
+    ]
+  },
+  {
+    "id": 17,
+    "name": "Margherita Pizza",
+    "category": "Italian",
+    "time": "30 min",
+    "rating": "4.9",
+    "image": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=600",
+    "ingredients": [
+      "Pizza dough",
+      "Tomato sauce",
+      "Mozzarella",
+      "Fresh basil",
+      "Olive oil"
+    ],
+    "instructions": [
+      "Heat the oven to 230°C.",
+      "Spread tomato sauce over the dough.",
+      "Top with mozzarella and basil.",
+      "Bake until the crust is golden and finish with olive oil."
+    ],
+    "minutes": 30,
+    "vegetarian": true,
+    "difficulty": "Easy",
+    "tags": [
+      "Quick ⚡",
+      "Healthy 🥗"
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Crispy Chicken Tenders",
+    "category": "Fast Food",
+    "time": "30 min",
+    "rating": "4.7",
+    "image": "https://images.unsplash.com/photo-1562967914-608f82629710?w=600",
+    "ingredients": [
+      "Chicken tenders",
+      "Flour",
+      "Egg",
+      "Breadcrumbs",
+      "Paprika",
+      "Oil"
+    ],
+    "instructions": [
+      "Season the flour with paprika.",
+      "Dip chicken in flour, beaten egg, then breadcrumbs.",
+      "Bake or fry until crisp and fully cooked.",
+      "Serve with your favorite dipping sauce."
+    ],
+    "minutes": 30,
+    "vegetarian": false,
+    "difficulty": "Easy",
+    "tags": [
+      "Quick ⚡"
+    ]
+  },
+  {
+    "id": 19,
+    "name": "Salmon Sushi Bowl",
+    "category": "Japanese",
+    "time": "35 min",
+    "rating": "4.8",
+    "image": "https://images.unsplash.com/photo-1579871494447-9811cf80d66c?w=600",
+    "ingredients": [
+      "Sushi rice",
+      "Salmon",
+      "Cucumber",
+      "Avocado",
+      "Rice vinegar",
+      "Soy sauce"
+    ],
+    "instructions": [
+      "Cook sushi rice and season with rice vinegar.",
+      "Prepare salmon and slice the vegetables.",
+      "Arrange rice, salmon, cucumber, and avocado in a bowl.",
+      "Serve with soy sauce."
+    ],
+    "minutes": 35,
+    "vegetarian": false,
+    "difficulty": "Easy",
+    "tags": []
+  },
+  {
+    "id": 20,
+    "name": "Vegetable Fried Rice",
+    "category": "Chinese",
+    "time": "20 min",
+    "rating": "4.7",
+    "image": "https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=600",
+    "ingredients": [
+      "Cooked rice",
+      "Egg",
+      "Carrot",
+      "Peas",
+      "Soy sauce",
+      "Spring onion"
+    ],
+    "instructions": [
+      "Scramble the egg in a hot pan and set aside.",
+      "Stir-fry carrot and peas until tender.",
+      "Add rice, soy sauce, and egg.",
+      "Toss together and top with spring onion."
+    ],
+    "minutes": 20,
+    "vegetarian": true,
+    "difficulty": "Easy",
+    "tags": [
+      "Quick ⚡",
+      "Healthy 🥗"
+    ]
+  },
+  {
+    "id": 21,
+    "name": "Tiramisu",
+    "category": "Desserts",
+    "time": "30 min + chilling",
+    "rating": "4.9",
+    "image": "https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?w=600",
+    "ingredients": [
+      "Ladyfinger biscuits",
+      "Espresso",
+      "Mascarpone",
+      "Cream",
+      "Sugar",
+      "Cocoa powder"
+    ],
+    "instructions": [
+      "Whip mascarpone, cream, and sugar until smooth.",
+      "Briefly dip ladyfingers in espresso.",
+      "Layer biscuits with the mascarpone mixture.",
+      "Dust with cocoa and chill before serving."
+    ],
+    "minutes": 30,
+    "vegetarian": true,
+    "difficulty": "Easy",
+    "tags": [
+      "Quick ⚡"
+    ]
+  },
+  {
+    "id": 22,
+    "name": "Butter Chicken",
+    "category": "Indian",
+    "time": "50 min",
+    "rating": "4.9",
+    "image": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=600",
+    "ingredients": [
+      "Chicken",
+      "Tomatoes",
+      "Butter",
+      "Cream",
+      "Garam masala",
+      "Ginger"
+    ],
+    "instructions": [
+      "Brown seasoned chicken pieces.",
+      "Simmer tomatoes with butter, ginger, and spices.",
+      "Blend the sauce until smooth and stir in cream.",
+      "Add chicken and simmer until cooked through."
+    ],
+    "minutes": 50,
+    "vegetarian": false,
+    "difficulty": "Medium",
+    "tags": [
+      "Spicy 🌶"
+    ]
+  },
+  {
+    "id": 23,
+    "name": "Pesto Gnocchi",
+    "category": "Italian",
+    "time": "25 min",
+    "rating": "4.8",
+    "image": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?w=600",
+    "ingredients": [
+      "Potato gnocchi",
+      "Basil pesto",
+      "Parmesan",
+      "Olive oil",
+      "Cherry tomatoes"
+    ],
+    "instructions": [
+      "Boil gnocchi until they float.",
+      "Warm pesto with a splash of cooking water.",
+      "Toss gnocchi in the pesto.",
+      "Top with Parmesan and cherry tomatoes."
+    ],
+    "minutes": 25,
+    "vegetarian": true,
+    "difficulty": "Easy",
+    "tags": [
+      "Quick ⚡",
+      "Healthy 🥗"
+    ]
+  },
+  {
+    "id": 24,
+    "name": "Classic Hot Dog",
+    "category": "Fast Food",
+    "time": "15 min",
+    "rating": "4.6",
+    "image": "https://images.unsplash.com/photo-1612392062631-94dd858cba88?w=600",
+    "ingredients": [
+      "Hot dog sausages",
+      "Buns",
+      "Mustard",
+      "Ketchup",
+      "Onion relish"
+    ],
+    "instructions": [
+      "Grill or pan-cook the sausages until hot.",
+      "Warm the buns.",
+      "Place a sausage in each bun.",
+      "Top with mustard, ketchup, and relish."
+    ],
+    "minutes": 15,
+    "vegetarian": false,
+    "difficulty": "Easy",
+    "tags": [
+      "Quick ⚡"
+    ]
+  },
+  {
+    "id": 25,
+    "name": "Armenian Harissa",
+    "category": "Armenian",
+    "time": "2 hr",
+    "rating": "4.8",
+    "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=600",
+    "ingredients": [
+      "Pearl wheat",
+      "Chicken",
+      "Onion",
+      "Butter",
+      "Salt",
+      "Black pepper"
+    ],
+    "instructions": [
+      "Simmer wheat and chicken in water until very tender.",
+      "Remove bones and shred the chicken.",
+      "Stir and beat the mixture until creamy.",
+      "Season and serve with melted butter."
+    ],
+    "minutes": 120,
+    "vegetarian": false,
+    "difficulty": "Hard",
+    "tags": [
+      "Spicy 🌶"
+    ]
+  },
+  {
+    "id": 26,
+    "name": "Japanese Chicken Katsu",
+    "category": "Japanese",
+    "time": "35 min",
+    "rating": "4.8",
+    "image": "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=600",
+    "ingredients": [
+      "Chicken breast",
+      "Panko breadcrumbs",
+      "Flour",
+      "Egg",
+      "Rice",
+      "Tonkatsu sauce"
+    ],
+    "instructions": [
+      "Flatten and season the chicken.",
+      "Coat in flour, egg, and panko.",
+      "Pan-fry until golden and fully cooked.",
+      "Slice and serve with rice and tonkatsu sauce."
+    ],
+    "minutes": 35,
+    "vegetarian": false,
+    "difficulty": "Easy",
+    "tags": []
+  },
+  {
+    "id": 27,
+    "name": "Chinese Egg Drop Soup",
+    "category": "Chinese",
+    "time": "20 min",
+    "rating": "4.6",
+    "image": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=600",
+    "ingredients": [
+      "Chicken broth",
+      "Eggs",
+      "Cornstarch",
+      "Green onion",
+      "White pepper",
+      "Sesame oil"
+    ],
+    "instructions": [
+      "Bring broth to a gentle simmer.",
+      "Stir in a little cornstarch slurry to thicken.",
+      "Drizzle in beaten eggs while stirring gently.",
+      "Finish with green onion, white pepper, and sesame oil."
+    ],
+    "minutes": 20,
+    "vegetarian": false,
+    "difficulty": "Easy",
+    "tags": [
+      "Quick ⚡"
+    ]
+  },
+  {
+    "id": 28,
+    "name": "Lemon Ricotta Cake",
+    "category": "Desserts",
+    "time": "60 min",
+    "rating": "4.8",
+    "image": "https://images.unsplash.com/photo-1519915028121-7d3463d20b13?w=600",
+    "ingredients": [
+      "Ricotta",
+      "Flour",
+      "Sugar",
+      "Eggs",
+      "Lemon zest",
+      "Butter"
+    ],
+    "instructions": [
+      "Cream butter and sugar, then beat in eggs.",
+      "Fold in ricotta, lemon zest, and flour.",
+      "Pour into a greased cake pan.",
+      "Bake at 175°C until golden and set."
+    ],
+    "minutes": 60,
+    "vegetarian": true,
+    "difficulty": "Hard",
+    "tags": []
+  },
+  {
+    "id": 29,
+    "name": "Palak Paneer",
+    "category": "Indian",
+    "time": "35 min",
+    "rating": "4.8",
+    "image": "https://images.unsplash.com/photo-1631452180519-c014fe946bc7?w=600",
+    "ingredients": [
+      "Paneer",
+      "Spinach",
+      "Onion",
+      "Tomato",
+      "Ginger",
+      "Garam masala"
+    ],
+    "instructions": [
+      "Blanch spinach and blend into a puree.",
+      "Cook onion, tomato, ginger, and spices.",
+      "Stir in spinach puree and simmer.",
+      "Add paneer cubes and warm through."
+    ],
+    "minutes": 35,
+    "vegetarian": true,
+    "difficulty": "Easy",
+    "tags": [
+      "Healthy 🥗",
+      "Spicy 🌶"
+    ]
+  },
+  {
+    "id": 30,
+    "name": "Spaghetti Bolognese",
+    "category": "Italian",
+    "time": "45 min",
+    "rating": "4.9",
+    "image": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=600",
+    "ingredients": [
+      "Spaghetti",
+      "Ground beef",
+      "Tomatoes",
+      "Onion",
+      "Garlic",
+      "Parmesan"
+    ],
+    "instructions": [
+      "Boil spaghetti until al dente.",
+      "Cook onion, garlic, and ground beef until browned.",
+      "Add tomatoes and simmer the sauce.",
+      "Serve over pasta with Parmesan."
+    ],
+    "minutes": 45,
+    "vegetarian": false,
+    "difficulty": "Medium",
+    "tags": []
+  },
+  {
+    "id": 31,
+    "name": "Onion Rings",
+    "category": "Fast Food",
+    "time": "25 min",
+    "rating": "4.7",
+    "image": "https://images.unsplash.com/photo-1639024471283-03518883512d?w=600",
+    "ingredients": [
+      "Onions",
+      "Flour",
+      "Milk",
+      "Breadcrumbs",
+      "Paprika",
+      "Oil"
+    ],
+    "instructions": [
+      "Slice onions into rings.",
+      "Dip rings in seasoned flour and milk, then breadcrumbs.",
+      "Fry in hot oil until crisp and golden.",
+      "Drain and serve warm."
+    ],
+    "minutes": 25,
+    "vegetarian": true,
+    "difficulty": "Easy",
+    "tags": [
+      "Quick ⚡"
+    ]
+  },
+  {
+    "id": 32,
+    "name": "Armenian Manti",
+    "category": "Armenian",
+    "time": "1 hr",
+    "rating": "4.8",
+    "image": "https://www.seriouseats.com/thmb/yGkgNuwRg0-Y5Ut75xsyqa0BZ9o=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/__opt__aboutcom__coeus__resources__content_migration__serious_eats__seriouseats.com__2020__12__20121214-Manti-Andrew-Janjigian-45-9b6782b44d7043d692a283ff9a69c2b9.jpg",
+    "ingredients": [
+      "Flour",
+      "Ground beef",
+      "Onion",
+      "Yogurt",
+      "Garlic",
+      "Paprika"
+    ],
+    "instructions": [
+      "Make a firm dough and roll it thin.",
+      "Cut into small squares and fill with seasoned beef.",
+      "Pinch the edges together and bake until golden.",
+      "Serve with garlic yogurt and paprika butter."
+    ],
+    "minutes": 60,
+    "vegetarian": false,
+    "difficulty": "Hard",
+    "tags": [
+      "Spicy 🌶"
+    ]
+  },
+  {
+    "id": 33,
+    "name": "Miso Ramen",
+    "category": "Japanese",
+    "time": "40 min",
+    "rating": "4.9",
+    "image": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=600",
+    "ingredients": [
+      "Ramen noodles",
+      "Miso paste",
+      "Vegetable broth",
+      "Egg",
+      "Mushrooms",
+      "Spring onion"
+    ],
+    "instructions": [
+      "Simmer broth with miso paste.",
+      "Cook noodles separately.",
+      "Add mushrooms to the broth until tender.",
+      "Serve broth over noodles with egg and spring onion."
+    ],
+    "minutes": 40,
+    "vegetarian": true,
+    "difficulty": "Medium",
+    "tags": [
+      "Healthy 🥗"
+    ]
+  },
+  {
+    "id": 34,
+    "name": "Armenian Steak (Khorovats)",
+    "category": "Armenian",
+    "time": "35 min + marinating",
+    "rating": "4.9",
+    "image": "https://images.unsplash.com/photo-1544025162-d76694265947?w=600",
+    "ingredients": [
+      "Beef sirloin or ribeye",
+      "Onion",
+      "Garlic",
+      "Olive oil",
+      "Paprika",
+      "Black pepper",
+      "Salt",
+      "Lemon"
+    ],
+    "instructions": [
+      "Cut the beef into thick steaks and season with salt, pepper, paprika, minced garlic, and a little oil.",
+      "Slice the onion and mix with the beef; marinate for at least 30 minutes.",
+      "Heat a grill or heavy pan until very hot.",
+      "Grill steaks for 3–5 minutes per side, depending on thickness and desired doneness.",
+      "Rest the steak for 5 minutes, squeeze lemon over it, and serve with grilled onion and vegetables."
+    ],
+    "minutes": 35,
+    "vegetarian": false,
+    "difficulty": "Easy",
+    "tags": [
+      "Spicy 🌶"
+    ]
+  },
+  {
+    "id": 35,
+    "name": "Chinese Scallion Pancakes",
+    "category": "Chinese",
+    "time": "40 min",
+    "rating": "4.7",
+    "image": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=600",
+    "ingredients": [
+      "Flour",
+      "Warm water",
+      "Scallions",
+      "Sesame oil",
+      "Salt",
+      "Cooking oil"
+    ],
+    "instructions": [
+      "Mix flour and warm water into a dough and rest.",
+      "Roll thin, brush with sesame oil, and scatter scallions.",
+      "Roll up, coil, and flatten into pancakes.",
+      "Pan-fry until crisp and golden on both sides."
+    ],
+    "minutes": 40,
+    "vegetarian": true,
+    "difficulty": "Medium",
+    "tags": []
+  },
+  {
+    "id": 36,
+    "name": "Chocolate Chip Cookies",
+    "category": "Desserts",
+    "time": "30 min",
+    "rating": "4.9",
+    "image": "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=600",
+    "ingredients": [
+      "Flour",
+      "Butter",
+      "Brown sugar",
+      "Egg",
+      "Chocolate chips",
+      "Vanilla"
+    ],
+    "instructions": [
+      "Cream butter and sugar together.",
+      "Mix in egg and vanilla, then fold in flour and chocolate chips.",
+      "Scoop dough onto a lined baking tray.",
+      "Bake at 180°C until the edges are golden."
+    ],
+    "minutes": 30,
+    "vegetarian": true,
+    "difficulty": "Easy",
+    "tags": [
+      "Quick ⚡"
+    ]
+  }
+]

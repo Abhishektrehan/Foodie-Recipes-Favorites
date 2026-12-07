@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#e76f35">
+    <title>Thank You | Foodie</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .thank-you-page { min-height:100vh; display:grid; place-items:center; padding:24px; background:#fce4ec; }
+        .thank-you-card { width:min(100%,560px); padding:clamp(28px,6vw,56px); border-radius:24px; background:white; text-align:center; box-shadow:0 12px 40px rgba(50,30,40,.1); }
+        .thank-you-card h1 { color:#e76f35; margin:0 0 14px; }
+        .thank-you-card p { color:#666; margin:0 0 26px; line-height:1.6; }
+        body.dark .thank-you-page { background:#18212b; }
+        body.dark .thank-you-card { background:#222e3b; color:var(--text); }
+        body.dark .thank-you-card p { color:#cbd5df; }
+    </style>
+</head>
+<body>
+    <main class="thank-you-page">
+        <section class="thank-you-card" aria-labelledby="thankYouTitle">
+            <h1 id="thankYouTitle">Thank you! 💌</h1>
+            <p>Thanks for reaching out to Foodie! This demo form does not send messages yet.</p>
+            <a class="btn" href="index.html#home">Back to Foodie</a>
+        </section>
+    </main>
+    <script>if (localStorage.getItem("foodie-dark") === "1") document.body.classList.add("dark");</script>
+</body>
+</html>

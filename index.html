@@ -1,0 +1,266 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#e76f35">
+    <link rel="manifest" href="manifest.json">
+
+    <title>Foodie - Recipes & Favorites</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <nav class="navbar">
+
+            <h2 class="logo">Foodie<span>♥</span></h2>
+
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#recipes">Recipes</a></li>
+                <li><a href="#favorites">Favorites <span id="favoriteCount">♥ 0</span></a></li>
+                <li><a href="#shoppingList">Shopping list</a></li>
+                <li><a href="#addRecipe">Add recipe</a></li>
+                <li><a href="#mealPlanner">Meal plan</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#things">My Fav Things</a></li>
+            </ul>
+            <button id="themeToggle" class="utility-btn" type="button" aria-label="Toggle dark mode">🌙 Dark mode</button>
+            <label class="language-picker">Language <select id="languageSelect" aria-label="Select language"><option value="en">English</option><option value="hi">हिन्दी</option></select></label>
+
+        </nav>
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero">
+
+        <div class="hero-content">
+
+            <span class="hero-tag">
+                WELCOME TO MY FOOD WORLD
+            </span>
+
+            <h1>Good Food, Good Mood!</h1>
+
+            <p>
+                Discover delicious recipes and explore
+                all my favorite things.
+            </p>
+
+            <a href="#recipes" class="btn">
+                Explore Recipes →</a>
+
+        </div>
+
+    </section>
+
+
+    <!-- RECIPES SECTION -->
+    <section id="recipes" class="section">
+
+        <h2>Explore The Recipes 🍽️</h2>
+
+        <p class="subtitle">
+            Delicious food for every mood.
+        </p>
+        <div class="discovery-tools">
+            <button id="surpriseMe" class="btn" type="button">🎲 Surprise me</button>
+            <label>Max time: <span id="maxTimeLabel">Any</span><input id="maxTime" type="range" min="0" max="120" step="5" value="0"></label>
+            <label>Your ingredients<input id="pantryInput" type="text" placeholder="rice, tomato, chicken"></label>
+            <button id="clearFilters" class="utility-btn" type="button">Clear filters</button>
+        </div>
+        <form id="apiSearchForm" class="api-search-form"><label>Search TheMealDB <input name="query" required placeholder="e.g. pasta"></label><button class="utility-btn" type="submit">Search</button><p id="apiSearchStatus" aria-live="polite" role="status"></p></form>
+
+        <section id="onlineResultsSection" class="online-results-section" aria-labelledby="onlineResultsTitle" hidden>
+            <h3 id="onlineResultsTitle">TheMealDB search results</h3>
+            <div id="onlineResults" class="recipe-container" aria-live="polite"></div>
+        </section>
+
+        <section class="recent-section" aria-labelledby="recentTitle"><h3 id="recentTitle">Recently viewed</h3><div id="recentRecipes" class="recipe-container"></div></section>
+
+        <!-- SEARCH -->
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search your favorite recipe..."
+            aria-label="Search recipes"
+        >
+
+        <div class="recipe-tools">
+            <input type="text" id="ingredientSearch" placeholder="Ingredients: chicken, rice" aria-label="Search by ingredients">
+            <label>Sort <select id="sortSelect"><option value="default">Featured</option><option value="rating">Rating</option><option value="time">Time</option><option value="name">Name</option></select></label>
+            <label>Type <select id="dietFilter"><option value="All">All</option><option value="Veg">Vegetarian</option><option value="Non-veg">Non-vegetarian</option></select></label>
+        </div>
+
+        <!-- CATEGORY FILTERS -->
+        <div class="filters">
+
+            <button class="filter-btn active" data-category="All">
+                All
+            </button>
+
+            <button class="filter-btn" data-category="Indian">🇮🇳 Indian</button>
+            <button class="filter-btn" data-category="Italian">🇮🇹 Italian</button>
+            <button class="filter-btn" data-category="Fast Food">🍔 Fast Food</button>
+            <button class="filter-btn" data-category="Armenian">🇦🇲 Armenian</button>
+            <button class="filter-btn" data-category="Japanese">🇯🇵 Japanese</button>
+            <button class="filter-btn" data-category="Chinese">🇨🇳 Chinese</button>
+            <button class="filter-btn" data-category="Desserts">🍰 Desserts</button>
+        </div>
+
+
+        <!-- RECIPE CARDS -->
+        <div id="recipeContainer" class="recipe-container" aria-live="polite" aria-busy="false"></div>
+        <button id="loadMore" class="btn load-more" type="button">Load more</button>
+
+    </section>
+
+    <section id="recipeOfDay" class="section recipe-of-day" aria-labelledby="dailyTitle">
+        <h2 id="dailyTitle">Recipe of the Day</h2>
+        <div id="dailyRecipe"></div>
+    </section>
+
+    <section id="addRecipe" class="section add-recipe-section">
+        <h2>Add your own recipe</h2>
+        <p class="subtitle">Save a recipe in this browser.</p>
+        <form id="recipeForm" class="recipe-form">
+            <label>Recipe name<input name="name" required maxlength="70"></label>
+            <label>Category<select name="category"><option>Indian</option><option>Italian</option><option>Fast Food</option><option>Armenian</option><option>Japanese</option><option>Chinese</option><option>Desserts</option></select></label>
+            <label>Cooking time in minutes<input name="minutes" type="number" min="1" max="1440" required></label>
+            <label>Ingredients, separated by commas<textarea name="ingredients" required rows="3"></textarea></label>
+            <label>Instructions, one step per line<textarea name="instructions" required rows="4"></textarea></label>
+            <label>Calories per serving (optional)<input name="calories" type="number" min="0"></label>
+            <label>Protein in grams (optional)<input name="protein" type="number" min="0"></label>
+            <label>Carbs in grams (optional)<input name="carbs" type="number" min="0"></label>
+            <label class="checkbox-label"><input name="vegetarian" type="checkbox"> Vegetarian</label>
+            <button class="btn" type="submit">Save recipe</button>
+        </form>
+    </section>
+
+    <section id="shoppingList" class="section shopping-list-section" aria-labelledby="shoppingTitle">
+        <h2 id="shoppingTitle">My Shopping List</h2>
+        <p class="subtitle">Checked ingredients are saved here.</p>
+        <ul id="shoppingListItems" class="shopping-list" aria-live="polite"></ul>
+        <button id="clearShoppingList" class="utility-btn" type="button">Clear shopping list</button>
+    </section>
+
+    <section id="mealPlanner" class="section planner-section">
+        <h2>Weekly meal planner</h2><p class="subtitle">Choose a recipe for each day. Your plan stays in this browser.</p>
+        <div id="mealPlannerGrid" class="planner-grid"></div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+        <h2>Contact</h2><p class="subtitle">Send a note about Foodie.</p>
+        <form id="contactForm" class="recipe-form contact-form">
+            <label>Name<input name="name" required maxlength="80"></label>
+            <label>Email<input name="email" type="email" required maxlength="120"></label>
+            <label>Message<textarea name="message" required minlength="10" maxlength="1000" rows="4"></textarea></label>
+            <button class="btn" type="submit">Send message</button>
+        </form>
+    </section>
+
+
+    <!-- FAVORITE RECIPES -->
+    <section id="favorites" class="section favorites-section">
+
+        <h2>My Favorite Recipes ❤️</h2>
+
+        <p class="subtitle">
+            All your saved recipes in one place.
+        </p>
+
+        <div id="favoriteContainer" class="recipe-container"></div>
+
+    </section>
+
+
+    <!-- FAVORITE THINGS -->
+    <section id="things" class="section things-section">
+
+        <h2>My Favorite Things ✨</h2>
+
+        <p class="subtitle">
+            A little collection of things I love.
+        </p>
+
+        <div class="things-container">
+
+            <div class="thing-card">
+                <div class="thing-icon">🍕</div>
+                <h3>Favorite Food</h3>
+                <p>Pizza & Burgers</p>
+            </div>
+
+            <div class="thing-card">
+                <div class="thing-icon">🎮</div>
+                <h3>Favorite Hobby</h3>
+                <p>Gaming</p>
+            </div>
+
+            <div class="thing-card">
+                <div class="thing-icon">🎵</div>
+                <h3>Favorite Music</h3>
+                <p>Music & Playlists</p>
+            </div>
+
+            <div class="thing-card">
+                <div class="thing-icon">🎬</div>
+                <h3>Favorite Movies</h3>
+                <p>Movies & Series</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- RECIPE DETAILS MODAL -->
+    <div id="recipeModal" class="modal" role="dialog" aria-modal="true" aria-label="Recipe details" aria-hidden="true">
+
+        <div class="modal-content">
+
+            <button
+                id="closeModal"
+                class="close-btn"
+                aria-label="Close recipe details"
+            >
+                &times;
+            </button>
+
+        <div id="modalDetails"></div>
+
+        </div>
+
+    </div>
+    <div id="cookingMode" class="cooking-mode" role="dialog" aria-modal="true" aria-labelledby="cookingModeTitle" hidden>
+        <button id="exitCookingMode" class="utility-btn" type="button">Exit cooking mode</button>
+        <h2 id="cookingModeTitle">Cooking mode</h2><p id="cookingStep"></p>
+        <div><button id="previousStep" class="utility-btn" type="button">← Back</button><span id="stepCount"></span><button id="nextStep" class="btn" type="button">Next →</button></div>
+    </div>
+    <button id="backToTop" class="back-to-top" type="button" aria-label="Back to top">↑</button>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <h3>Foodie❤</h3>
+
+        <p>Made with ❤️ and a little bit of flavor.</p>
+
+        <p>© 2026 Foodie. All rights reserved.</p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="js/script.js"></script>
+
+</body>
+</html>
+
