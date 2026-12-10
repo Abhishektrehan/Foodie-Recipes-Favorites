@@ -1,7 +1,11 @@
 from __future__ import annotations
 
 import json
+import os
+import re
 import sqlite3
+import urllib.error
+import urllib.request
 from pathlib import Path
 from typing import Any
 
@@ -75,6 +79,50 @@ def service_worker_asset():
     response.headers["Service-Worker-Allowed"] = "/"
     response.headers["Cache-Control"] = "no-cache"
     return response
+
+
+@app.post("/contact")
+def send_contact_message():
+    payload = request.get_json(silent=True)
+    if not isinstance(payload, dict):
+        return jsonify({"error": "Expected a JSON message"}), 400
+
+    name = str(payload.get("name", "")).strip()
+    sender_email = str(payload.get("email", "")).strip()
+    message = str(payload.get("message", "")).strip()
+    if not name or len(name) > 80:
+        return jsonify({"error": "Enter a name of at most 80 characters"}), 400
+    if len(sender_email) > 120 or not re.fullmatch(r"[^\s@]+@[^\s@]+\.[^\s@]+", sender_email):
+        return jsonify({"error": "Enter a valid email address"}), 400
+    if len(message) < 10 or len(message) > 1000:
+        return jsonify({"error": "Message must be between 10 and 1000 characters"}), 400
+
+    api_key = os.environ.get("RESEND_API_KEY", "").strip()
+    from_email = os.environ.get("CONTACT_FROM_EMAIL", "").strip()
+    to_email = os.environ.get("CONTACT_TO_EMAIL", "").strip()
+    if not api_key or not from_email or not to_email:
+        return jsonify({"error": "Contact email is not configured on the server"}), 503
+
+    email_payload = {
+        "from": from_email,
+        "to": [to_email],
+        "reply_to": sender_email,
+        "subject": f"Foodie contact message from {name}",
+        "text": f"Name: {name}\nEmail: {sender_email}\n\n{message}",
+    }
+    api_request = urllib.request.Request(
+        "https://api.resend.com/emails",
+        data=json.dumps(email_payload).encode("utf-8"),
+        headers={"Authorization": f"Bearer {api_key}", "Content-Type": "application/json"},
+        method="POST",
+    )
+    try:
+        with urllib.request.urlopen(api_request, timeout=20) as response:
+            if not 200 <= response.status < 300:
+                return jsonify({"error": "Could not send your message right now"}), 502
+    except (urllib.error.URLError, TimeoutError):
+        return jsonify({"error": "Email service is temporarily unavailable. Please try again."}), 502
+    return jsonify({"message": "Your message has been sent"}), 200
 
 
 @app.get("/api/recipes")
