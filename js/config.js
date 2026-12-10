@@ -1,1 +1,1 @@
-window.FOODIE_API_URL = "https://foodie-recipes-api.onrender.com";
+window.FOODIE_API_URL = "https://foodie-recipes-api.onrender.com/";
