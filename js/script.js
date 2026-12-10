@@ -3,7 +3,11 @@
 // ==========================================
 
 const configuredApi = (window.FOODIE_API_URL || "").trim().replace(/\/$/, "");
-const API = configuredApi || (["5500", "5501"].includes(location.port) ? "http://127.0.0.1:5000" : "");
+const isLiveServer = ["5500", "5501"].includes(location.port);
+const isGitHubPages = location.hostname.endsWith(".github.io");
+const API = configuredApi || (isLiveServer
+    ? "http://127.0.0.1:5000"
+    : isGitHubPages ? "https://foodie-recipes-favorites.onrender.com" : "");
 const _fetch = window.fetch.bind(window);
 window.fetch = (url, options) =>
     _fetch(typeof url === "string" && url.startsWith("/api/") ? API + url : url, options);
