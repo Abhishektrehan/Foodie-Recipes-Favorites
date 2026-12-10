@@ -1,4 +1,4 @@
-const CACHE_NAME = "foodie-shell-v19";
+const CACHE_NAME = "foodie-shell-v20";
 const APP_FILES = ["./", "index.html", "thankyou.html", "css/style.css", "js/config.js", "js/script.js", "manifest.json", "images/foodie-icon.svg"];
 
 self.addEventListener("install", event => {

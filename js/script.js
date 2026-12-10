@@ -5,9 +5,10 @@
 const configuredApi = (window.FOODIE_API_URL || "").trim().replace(/\/$/, "");
 const isLiveServer = ["5500", "5501"].includes(location.port);
 const isGitHubPages = location.hostname.endsWith(".github.io");
+const deployedApi = "https://foodie-recipes-api.onrender.com";
 const API = configuredApi || (isLiveServer
     ? "http://127.0.0.1:5000"
-    : isGitHubPages ? "https://foodie-recipes-favorites.onrender.com" : "");
+    : isGitHubPages ? deployedApi : "");
 const _fetch = window.fetch.bind(window);
 window.fetch = (url, options) =>
     _fetch(typeof url === "string" && url.startsWith("/api/") ? API + url : url, options);
