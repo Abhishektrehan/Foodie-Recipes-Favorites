@@ -923,7 +923,10 @@ window.addEventListener("hashchange", () => {
 async function init() {
     try {
         const [recipeResponse, favoriteResponse] = await Promise.all([fetch(`${API}/api/recipes`), fetch(`${API}/api/favorites`)]);
-        if (!recipeResponse.ok || !favoriteResponse.ok) throw new Error("Backend returned an unsuccessful response");
+        if (!recipeResponse.ok || !favoriteResponse.ok) {
+            const failedResponse = !recipeResponse.ok ? recipeResponse : favoriteResponse;
+            throw new Error(`Recipe server returned HTTP ${failedResponse.status}`);
+        }
         const [recipeData, favoriteData] = await Promise.all([recipeResponse.json(), favoriteResponse.json()]);
         if (!Array.isArray(recipeData) || !Array.isArray(favoriteData)) throw new Error("Backend returned an unexpected data format");
         let loadedRecipes = recipeData;
@@ -949,7 +952,10 @@ async function init() {
         favorites = favoriteData.map(Number);
     } catch (error) {
         console.error("Could not load data:", error);
-        showToast("Could not load recipes. Start the Flask backend, then refresh.");
+        const message = error instanceof TypeError
+            ? "Could not reach the online recipe server. Check the Render service URL, deployment, and CORS settings."
+            : `Could not load recipes. ${error.message || "Check the online recipe server and refresh."}`;
+        showToast(message);
     }
     displayRecipes();
     displayFavorites();
