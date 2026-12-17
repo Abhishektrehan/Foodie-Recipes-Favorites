@@ -1,10 +1,20 @@
-# Foodie-Recipes-Favorites
-recipes for food lover
+Foodie: Recipes & Favorites
 
-## Render API
+A recipe website built with plain HTML, CSS, JavaScript and Python, with around 37 recipes.
 
-The current `foodie-recipes-favorites.onrender.com` service returns 404 for `/api/recipes`, so it is not serving this Flask API. Create a separate service from this repository with **Render → New → Blueprint**. The included `render.yaml` sets the backend folder as the root and starts it with Gunicorn.
+🔗 Live demo: https://foodie-recipes-favorites.onrender.com
 
-The frontend expects the API at `https://foodie-recipes-api.onrender.com`. If Render assigns a different service URL, update `js/config.js` and the GitHub Pages fallback in `js/script.js`.
-
-To enable contact email, configure `RESEND_API_KEY`, `CONTACT_FROM_EMAIL` (a verified Resend sender), and `CONTACT_TO_EMAIL` in Render. Keep the API key in Render's environment settings, never in frontend JavaScript.
+✨ Features
+🔍 Search by ingredient
+🥗 Veg / non-veg filter
+↕️ Sort recipes
+❤️ Favorites with a counter
+🪟 Recipe details in a modal
+🌙 Dark mode
+⬆️ Back-to-top button
+🛠️ Tech Stack
+HTML5
+CSS3
+JavaScript
+Python
+Hosted on Render
